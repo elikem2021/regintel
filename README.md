@@ -1,6 +1,6 @@
 # RegIntel — Regulatory Intelligence Dashboard
 
-FDA recall intelligence with Hunter.io contact enrichment for DigiComply prospecting.
+FDA recall intelligence with Hunter.io contact enrichment for regulatory software prospecting.
 
 ## Setup
 1. `npm install`

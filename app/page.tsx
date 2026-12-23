@@ -108,7 +108,7 @@ export default function Dashboard() {
           <div style={{ display:'flex', alignItems:'center', gap:'8px' }}>
             <div style={{ width:'28px', height:'28px', background:'var(--accent-red)', borderRadius:'4px', display:'flex', alignItems:'center', justifyContent:'center', fontSize:'14px', fontWeight:700 }}>R</div>
             <span style={{ fontWeight:600, fontSize:'15px', letterSpacing:'-0.3px' }}>RegIntel</span>
-            <span style={{ color:'var(--text-muted)', fontSize:'12px' }}>by DigiComply</span>
+            <span style={{ color:'var(--text-muted)', fontSize:'12px' }}>for regulatory software prospecting</span>
           </div>
           <div style={{ display:'flex', alignItems:'center', gap:'6px', background:'rgba(63,185,80,0.1)', border:'1px solid rgba(63,185,80,0.2)', borderRadius:'20px', padding:'2px 10px' }}>
             <div className="live-pulse" style={{ width:'6px', height:'6px', borderRadius:'50%', background:'var(--accent-green)' }} />

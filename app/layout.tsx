@@ -3,7 +3,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'RegIntel — Food Safety Intelligence',
-  description: 'FDA recall and warning letter intelligence for DigiComply prospecting',
+  description: 'FDA recall and warning letter intelligence for regulatory software prospecting',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
